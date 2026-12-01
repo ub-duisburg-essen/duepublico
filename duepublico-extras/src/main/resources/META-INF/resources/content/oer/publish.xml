@@ -12,7 +12,7 @@
     <h2 class="text-center mt-2 mb-3">
       <i class="fas fa-chalkboard-teacher mr-2" aria-hidden="true" />
       <i:de>Sie möchten Ihre OER-Materialien veröffentlichen? - Wir helfen Ihnen!</i:de>
-      <i:en>Would you like to publish your OER materials? - We can help you!</i:en>
+      <i:en>Would you like to publish your OER materials? - We can help!</i:en>
     </h2>
 
     <div class="card card-default">
@@ -95,7 +95,7 @@
           </i:de>
           <i:en>
             Further information on CC licenses can be found on the
-            <a href="https://www.uni-due.de/ub/publikationsdienste/cc_lizenzen.php" target="_blank">web pages of the University
+            <a href="https://www.uni-due.de/ub/en/publish/cc-licenses.php" target="_blank">web pages of the University
               Library</a>
             .
           </i:en>
