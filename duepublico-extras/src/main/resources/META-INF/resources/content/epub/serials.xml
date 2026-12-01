@@ -65,24 +65,6 @@
       </description>
     </series>
 
-    <series alias="ave">
-      <title>AVE-Studien</title>
-      <description>
-        <p>
-          AVE-Studien dokumentieren die Erkenntnisse aus der Feldforschung des vom Bundesministerium für
-          wirtschaftliche Zusammenarbeit und Entwicklung (BMZ)
-          geförderten Forschungsprojekts "Wege aus Armut, Vulnerabilität und Ernährungsunsicherheit" 
-          und bündeln relevante Hintergrundinformationen zur Armuts- und Ernährungssituation im 
-          Untersuchungsland. Daraus leiten sie Empfehlungen für die deutsche staatliche
-          Entwicklungszusammenarbeit ab.
-        </p>
-        <p>
-          Weitere Informationen finden Sie auf der Projektseite des INEF:
-          <a href="https://www.uni-due.de/inef/projekt_ave.php" target="_blank">https://www.uni-due.de/inef/projekt_ave.php</a>
-        </p>
-      </description>
-    </series>
-
     <series alias="bauthemen">
       <title>Bauthementag / Bauklimatag</title>
       <description>
@@ -467,7 +449,7 @@
 
 	  <series alias="kaleidoskop-sonderpaedagogik">
 		  <title>Kaleidoskop Sonderpädagogik</title>
-		  <cover>duepublico_derivate_00085914/form_cover.png</cover>
+		  <cover>duepublico_derivate_00085914/cover_kaleidoskop-sonderpaedagogik.png</cover>
 		  <description>
 			  <p>
 				<strong>Kaleidoskop Sonderpädagogik</strong> ist eine an der Universität Duisburg-Essen
@@ -482,7 +464,7 @@
 				sonderpädagogischen, inklusionspädagogischen, interdisziplinären und
 				praxisbezogenen Diskussion zu leisten.
 			  </p>
-			  <p>Weitere Informationen finden Sie auf <a href="https://journals.uni-due.de/kaleidoskop-sonderpaedagogik/index">https://journals.uni-due.de/kaleidoskop-sonderpaedagogik/index</a>
+			  <p>Weitere Informationen finden Sie auf der <a href="https://journals.uni-due.de/kaleidoskop-sonderpaedagogik/index" target="_blank">Homepage von Kaleidoskop Sonderpädagogik</a>.
 			  </p>
 			  <p>ISSN: 3055-246X
 			  </p>
@@ -556,6 +538,17 @@
         <p>
         Weitere Informationen finden Sie auf der Seite <a href="https://www.uni-due.de/germanistik/schlicht/literaturzugast.php" target="_blank">Literatur zu Gast</a>.
         </p>
+      </description>
+    </series>
+
+    <series alias="medea">
+      <title>ME_DEA : Mehrsprachigkeit und Erhalt von Herkunftssprachen - Duisburg-Essener Arbeitspapiere</title>
+      <cover>duepublico_derivate_00087719/cover_medea.jpg</cover>
+      <description>
+        <p>
+          „Mehrsprachigkeit und Erhalt von Herkunftssprachen – Duisburg-Essener Arbeitspapiere“ (ME_DEA) wird vom Institut für Deutsch als Zweit- und Fremdsprache der Universität Duisburg-Essen in Kooperation mit der Forschungsstelle Mehrsprachigkeit der Universität Osnabrück und dem Herkunftssprachenzentrum der Technischen Universität Darmstadt verantwortet.
+        </p>
+        <p>ISSN: 3056-6657</p>
       </description>
     </series>
 
@@ -685,6 +678,18 @@
             https://www.uni-due.de/perspicuitas/index.shtml/
           </a>
         </p>
+      </description>
+    </series>
+    
+    <series alias="zftipol">
+      <title>Policy paper der Stiftung Zentrum für Türkeistudien und Integrationsforschung</title>
+      <description>
+        <p>
+          Hrsg.:<br />
+          Stiftung Zentrum für Türkeistudien und Integrationsforschung (ZfTI),<br />
+          Institut der Johannes-Rau-Forschungsgemeinschaft (JRF)
+        </p>
+        <p>Weitere Informationen finden Sie auf der <a href="https://www.zfti.de/" target="_blank">Homepage</a> der Stiftung Zentrum für Türkeistudien und Integrationsforschung (ZfTI).</p>
       </description>
     </series>
 
@@ -827,6 +832,16 @@
       </description>
     </series>
     
+    <series alias="tagderlehre">
+      <title>Tag der Lehre</title>
+      <description>
+        <p>
+          Der Tag der Lehre bringt Lehrende, Studierende und Mitarbeitende zusammen, um sich über die Weiterentwicklung von Studium und Lehre auszutauschen. In Gesprächen, Vorträgen und Workshops werden Ideen vorgestellt, Erfahrungen geteilt und neue Perspektiven eröffnet. Der Tag der Lehre macht die Vielfalt guter Lehre sichtbar und stärkt eine gemeinsame Hochschulkultur, die Lernen und Wandel aktiv gestaltet.
+        </p>
+        <p>Weitere Informationen finden Sie auf der Website des ZHQE zum <a href="https://www.uni-due.de/zhqe/tagderlehre.php">Tag der Lehre</a>.</p>
+      </description>
+    </series>  
+    
      <series alias="polwissblog">
       <title>Über Politik aus der Wissenschaft</title>
       <description>
@@ -915,6 +930,18 @@
         </p>
         <p>Hrsg.: Institut für Politikwissenschaft, Universität Duisburg-Essen</p>
         <p>ISSN: 1865-6846</p>
+      </description>
+    </series>
+    
+    <series alias="zftiaktuell">
+      <title>ZfTI-aktuell</title>
+      <description>
+        <p>
+         Hrsg.:<br />
+         Stiftung Zentrum für Türkeistudien und Integrationsforschung (ZfTI),<br />
+         Institut der Johannes-Rau-Forschungsgemeinschaft (JRF)
+        </p>
+        <p>Weitere Informationen finden Sie auf der <a href="https://www.zfti.de/" target="_blank">Homepage</a> der Stiftung Zentrum für Türkeistudien und Integrationsforschung (ZfTI).</p>
       </description>
     </series>
 

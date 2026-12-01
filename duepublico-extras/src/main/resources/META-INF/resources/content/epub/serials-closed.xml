@@ -43,6 +43,35 @@
         </p>
       </description>
     </series>
+    
+    <series alias="ave-gp">
+      <title>AVE Good Practice Reihe</title>
+      <description>
+        <p>
+          Die Reihe AVE Good Practice ist Teil des vom Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ) von 2015 bis 2025 geförderten Forschungsprojekts „Wege aus Armut, Vulnerabilität und Ernährungsunsicherheit“ (AVE). Ziel des Vorhabens war es, Empfehlungen für die deutsche staatliche Entwicklungszusammenarbeit zu entwickeln, mit welchen Maßnahmen arme, vulnerable und ernährungsunsichere Bevölkerungsgruppen erreicht werden können, um ihre Situation wirksam und nachhaltig zu verbessern.
+        </p>
+        <p>
+          Weitere Informationen finden Sie auf der <a href="https://www.uni-due.de/inef/inef_projektreihen.php" target="_blank">Projektseite des INEF</a>.
+        </p>
+      </description>
+    </series>
+    
+    <series alias="ave">
+      <title>AVE-Studien</title>
+      <description>
+        <p>
+          AVE-Studien dokumentieren die Erkenntnisse aus der Feldforschung des vom Bundesministerium für
+          wirtschaftliche Zusammenarbeit und Entwicklung (BMZ)
+          geförderten Forschungsprojekts "Wege aus Armut, Vulnerabilität und Ernährungsunsicherheit" 
+          und bündeln relevante Hintergrundinformationen zur Armuts- und Ernährungssituation im 
+          Untersuchungsland. Daraus leiten sie Empfehlungen für die deutsche staatliche
+          Entwicklungszusammenarbeit ab.
+        </p>
+        <p>
+          Weitere Informationen finden Sie auf der <a href="https://www.uni-due.de/inef/projekt_ave.php" target="_blank">Projektseite des INEF</a>.
+        </p>
+      </description>
+    </series>
 
     <series alias="kwi-bericht">
       <title>Bericht: Kulturwissenschaftliches Institut</title>
