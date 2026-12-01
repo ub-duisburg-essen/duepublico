@@ -8,6 +8,19 @@
   <label xml:lang="x-uri" text="https://duepublico.uni-due.de/api/v1/classifications/sections" />
 
   <categories>
+  
+    <category ID="alster">
+      <label xml:lang="de" text="ALSTER - CASSIS" />
+      <category ID="alsteralster">
+        <label xml:lang="de" text="ALSTER" />
+      </category>
+      <category ID="alstercassis">
+        <label xml:lang="de" text="CASSIS" />
+      </category>
+      <category ID="alsterprojekt">
+        <label xml:lang="de" text="Projektübergreifend" />
+      </category>
+    </category>
 
     <category ID="GKMA">
       <label xml:lang="de" text="Textnachlass Germaine Krull" />
@@ -212,6 +225,10 @@
       </category>
       <category ID="sgoBookRev">
         <label xml:lang="de" text="Buchbesprechungen" />
+        <label xml:lang="en" text="Book Reviews" />
+      </category>
+      <category ID="sgoBookRevnew">
+        <label xml:lang="de" text="Rezensionen" />
         <label xml:lang="en" text="Book Reviews" />
       </category>
       <category ID="sgoAnnot">
